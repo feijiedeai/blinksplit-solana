@@ -2,8 +2,9 @@
 
 **BlinkSplit** is a consumer Solana payment and expense-splitting web app that turns any multi-currency fiat bill (`USD`, `EUR`, `SGD`, `GBP`) into a live-quoted, volatility-checked **Solana Blink** with structured **SPL Memo** settlement receipts.
 
-- **Live Demo URL**: `[Live Demo URL — Deployment Pending]`
-- **Demo Video**: `[Demo Video URL — artifacts/blinksplit-demo.mp4]`
+- **Live Demo URL**: https://blinksplit-solana.netlify.app
+- **Demo Video**: https://youtu.be/_YsR9Y4z6oQ
+- **GitHub Repository**: https://github.com/feijiedeai/blinksplit-solana
 - **Network**: Solana Devnet (`actions.json` + Solana Actions v2.2)
 
 ---
